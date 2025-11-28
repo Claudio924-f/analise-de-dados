@@ -1,0 +1,9 @@
+# .streamlit/config.toml
+
+[theme]
+# A cor principal do tema da CONAB (Azul escuro)
+primaryColor = "#79B854"   # Cor de destaque (botões, sliders) - Verde Claro
+backgroundColor = "#EBEBEB"  # Fundo principal do app (um cinza bem claro para contraste)
+secondaryBackgroundColor = "#0F558A" # Fundo das caixas e sidebar
+textColor = "#1D1D1D"       # Cor do texto (Quase Preto)
+font = "sans serif"
